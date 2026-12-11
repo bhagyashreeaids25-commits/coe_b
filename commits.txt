@@ -1,2 +1,2 @@
-hello git 
-this is my first file
+hello git this is my file
+welcome to git
